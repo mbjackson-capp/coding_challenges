@@ -43,6 +43,7 @@ def gridify(mapstr: str, intify=False, pad_char=None) -> np.array:
 
 def neighbor_locs(arr, x, y, include_diag=False):
     """Returns the indices of neighbors of a location in a 2-dimensional array."""
+    # TODO: make arr optional so this can be used in puzzles with no clear grid
     neighbor_locs = []
     for dx in range(-1, 2):
         for dy in range(-1, 2):
